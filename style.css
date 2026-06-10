@@ -1,0 +1,47 @@
+body {
+    margin: 20px;
+    font-family: Playfair Display, serif;
+    font-size: 18px;
+}
+
+.card_container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #8a7fff;
+    border-bottom: 3px solid #5F4B66;
+    border-radius: 32px; 
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+}
+.avatar {
+    width: 120px;
+    filter: drop-shadow(0px 0px 20px rgba(255, 255, 255, 0.3));
+}
+.contact_info {
+    font-family: Inter, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h3, h4, p {
+    margin: 10px 0;
+}
+
+h3{
+    color: #ffffff;
+}
+
+h4 {
+    color: #d8d4ff;
+}
+p{
+    color: #f1f1f1;
+    }
+
+p:hover, h4:hover, h3:hover {
+    text-shadow: 0px 2px 8px #5F4B66;
+}
